@@ -1,5 +1,7 @@
 // Import this first from sentry instrument!
 import '@utils/instrumentSentry';
+// Then keep dependencies that print straight to the console (libsignal sessions) out of the log
+import '@utils/quietConsole';
 
 // Now import other modules
 import { ProviderFiles } from '@api/provider/sessions';
